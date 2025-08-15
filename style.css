@@ -6,7 +6,25 @@
 
 body{
     margin: 0 100px;
+    padding: 0;
+    background: linear-gradient(135deg, #ffae00, #ff5151);
+    font-family: 'Poppins', sans-serif;
     background-color: #ffeae0;
+}
+
+button {
+    background-color: #ff5151;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button:hover {
+    background-color: #e63e3e;
+    transform: scale(1.05);
 }
 
 
@@ -91,6 +109,13 @@ input{
     align-items: center;
     justify-content: space-between;
     width: 100%;
+}
+
+
+.content-right img {
+    border-radius: 50%;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    width: 350px;
 }
 
 
